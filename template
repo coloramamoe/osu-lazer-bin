@@ -1,5 +1,5 @@
 pkgname=osu-lazer-bin
-version=2026.1223.1
+version=2026.1231.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -10,7 +10,7 @@ maintainer="colorama <colorama@duck.com>"
 license="MIT, CC-BY-NC-4.0"
 homepage="https://osu.ppy.sh/"
 distfiles="https://github.com/ppy/osu/releases/download/${version}-lazer/osu.AppImage"
-checksum=b839857532eece00f74c80863b87fc927bb818312c6e0c89d975de0f83e8993d
+checksum=101d7fcf15445be403300664c9e5b27d298581ad2f4cd923999445363734e0da
 repository=nonfree
 nostrip=yes
 nopie=yes
